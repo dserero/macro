@@ -5,7 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "blpapi>=3.25.5.1",
+    "blpapi",
     "ipykernel>=6.29.5",
     "matplotlib>=3.10.3",
     "numpy",
